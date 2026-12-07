@@ -1,0 +1,4 @@
+ts,team,engine,build,params
+2026-12-07 19:53:08,2A202603382,pg-halfvec,"m=16,ef_construction=32",ef_search=30
+2026-12-07 19:55:14,2A202603382,qd-turbo,,"ef=48,rescore=1,oversampling=2.0"
+2026-12-07 19:57:02,2A202603382,qd-turbo,,"ef=36,rescore=1,oversampling=1.5"

@@ -1,0 +1,116 @@
+{
+  "engine": "qd-int8",
+  "params": {
+    "ef": "48",
+    "rescore": "0"
+  },
+  "load": {
+    "n": 44549,
+    "qps": 2227.4,
+    "mean_ms": 7.18,
+    "p50_ms": 5.79,
+    "p95_ms": 14.82,
+    "p99_ms": 29.95,
+    "p99_ms_exact": 29.948547999999914,
+    "conc": 16,
+    "errors": 0,
+    "error_sample": [],
+    "littles_L": 15.99,
+    "server_cores": 3.26,
+    "throttled_pct": 0.0
+  },
+  "writes": {
+    "inserted": 995,
+    "customers_erased": 79,
+    "rows_erased": 265,
+    "target_inserts": 1000,
+    "target_erasures": 80,
+    "insert_lag": {
+      "p50_s": 0.06,
+      "p99_s": 0.301,
+      "max_s": 0.381,
+      "p99_s_exact": 0.30064829
+    },
+    "erasure_lag": {
+      "p50_s": 0.071,
+      "p99_s": 0.282,
+      "max_s": 0.342,
+      "p99_s_exact": 0.2816898299999996
+    }
+  },
+  "ghost_hits": 0,
+  "recall_after_churn": 0.8691,
+  "recall_after_churn_exact": 0.8691000000000001,
+  "stats_before": {
+    "disk_mb": 407.0,
+    "live_rows": 95000,
+    "indexed": 95000,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 194.9
+  },
+  "stats_after": {
+    "disk_mb": 698.0,
+    "live_rows": 95730,
+    "indexed": 95000,
+    "segments": 4,
+    "status": "yellow",
+    "mem_mb": 657.2
+  },
+  "timeline_p99": [
+    {
+      "t_s": 0.0,
+      "n": 13572,
+      "qps": 2714.4,
+      "mean_ms": 5.89,
+      "p50_ms": 5.25,
+      "p95_ms": 8.3,
+      "p99_ms": 10.65
+    },
+    {
+      "t_s": 5.0,
+      "n": 12775,
+      "qps": 2555.0,
+      "mean_ms": 6.26,
+      "p50_ms": 5.75,
+      "p95_ms": 10.1,
+      "p99_ms": 13.98
+    },
+    {
+      "t_s": 10.0,
+      "n": 12771,
+      "qps": 2554.2,
+      "mean_ms": 6.26,
+      "p50_ms": 5.81,
+      "p95_ms": 9.47,
+      "p99_ms": 12.13
+    },
+    {
+      "t_s": 15.0,
+      "n": 5431,
+      "qps": 1086.2,
+      "mean_ms": 14.74,
+      "p50_ms": 12.19,
+      "p95_ms": 33.85,
+      "p99_ms": 54.58
+    }
+  ],
+  "build": {},
+  "maintenance": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.28
+  },
+  "stats_after_maintenance": {
+    "disk_mb": 768.0,
+    "live_rows": 95730,
+    "indexed": 95537,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 574.6
+  },
+  "recall_after_maintenance": 0.8691,
+  "restore": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.0
+  }
+}
